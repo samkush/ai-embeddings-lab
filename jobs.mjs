@@ -38,5 +38,11 @@ export const jobs = [
     title: "Senior Accountant",
     description:
       "Financial accounting, taxation, auditing and balance sheet preparation."
-  }
+  },
+  {
+  id: 7,
+  title: "Senior AI Engineer",
+  description:
+    "LLMs, RAG, embeddings, Node.js, vector databases and Agentic AI."
+}
 ];
